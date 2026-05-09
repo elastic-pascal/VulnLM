@@ -19,39 +19,39 @@ const config: QuartzConfig = {
     baseUrl: "quartz.jzhao.xyz",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "modified",
-      theme: {
-        fontOrigin: "googleFonts",
-        cdnCaching: true,
-        typography: {
-          header: "Playfair Display",   // Scholarly serif for headings
-          body: "Source Serif 4",       // Readable serif body, academic feel
-          code: "JetBrains Mono",       // Clean, modern monospace
+    theme: {
+      fontOrigin: "googleFonts",
+      cdnCaching: true,
+      typography: {
+        header: "Inter",
+        body: "Inter",
+        code: "JetBrains Mono",
+      },
+      colors: {
+        lightMode: {
+          light: "#fdf6f0",       // Warm cream — easier on eyes than stark white
+          lightgray: "#f0e8df",   // Parchment — card surfaces, dividers
+          gray: "#c4b8ae",        // Dusty rose-beige — metadata, timestamps
+          darkgray: "#3d3530",    // Warm charcoal — body text (softer than pure #424242)
+          dark: "#1e1714",        // Deep warm brown-black — headings
+          secondary: "#3aaa6a",   // Sage green — links, active states
+          tertiary: "#7dcba0",    // Pale sage — hover states, decorative accents
+          highlight: "rgba(58, 170, 106, 0.08)",  // Barely-there green blush
+          textHighlight: "#f9e4b7bb",             // Soft butter yellow — text selection
         },
-        colors: {
-          lightMode: {
-            light: "#f7f6f1",           // Warm off-white, like aged paper
-            lightgray: "#e8e6df",       // Subtle warm gray
-            gray: "#a8a49c",            // Muted mid-tone
-            darkgray: "#3d3b36",        // Deep warm charcoal for body text
-            dark: "#1a1917",            // Near-black for headings
-            secondary: "#2c4a6e",       // Deep navy — primary accent
-            tertiary: "#5c7fa3",        // Steel blue — secondary accent
-            highlight: "rgba(44, 74, 110, 0.08)",    // Soft navy wash
-            textHighlight: "#f0e68c99",              // Muted yellow highlight
-          },
-          darkMode: {
-            light: "#13120f",           // Deep warm black
-            lightgray: "#252420",       // Subtle dark warm gray
-            gray: "#5c5a55",            // Mid-tone warm gray
-            darkgray: "#ccc9c0",        // Warm light gray for body text
-            dark: "#f0ede6",            // Warm off-white for headings
-            secondary: "#7fa8cc",       // Softened steel blue
-            tertiary: "#a3c4e0",        // Light sky blue accent
-            highlight: "rgba(127, 168, 204, 0.12)",  // Subtle blue wash
-            textHighlight: "#8a7a2299",              // Muted gold highlight
-          },
+        darkMode: {
+          light: "#1a1714",       // Deep warm brown-black — same family as light mode dark
+          lightgray: "#252019",   // Slightly lighter — card surfaces, code blocks
+          gray: "#6b5f55",        // Warm mid-tone — muted UI elements
+          darkgray: "#e0d4c8",    // Warm off-white — body text (not cold gray)
+          dark: "#f5ede4",        // Cream white — headings (warm, not blinding)
+          secondary: "#6dcc96",   // Lighter sage — links pop on dark bg without neon vibes
+          tertiary: "#9ddbb8",    // Pale sage hover
+          highlight: "rgba(109, 204, 150, 0.10)", // Subtle sage glow
+          textHighlight: "#b8943a99",             // Muted gold — warm complement to sage
         },
       },
+    },
   },
   plugins: {
     transformers: [
